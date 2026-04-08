@@ -1,0 +1,69 @@
+#foto {
+    width: 140px;
+    height: auto;
+}
+
+.primerdiv{
+    text-align: center;
+    background-color: #ffffff;
+    padding: 0px;
+    margin: 0px;
+    color: rgb(0, 0, 0);
+}
+
+.segundodiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#foto{
+    border-radius: 10px;
+    border:5px solid;
+    border-color: white;
+}
+
+body{
+    background-color: #000000;
+}
+
+hr{
+    height: 5px;
+    margin-top: 20px;
+    background-color: #ffffff;
+}
+
+.datos{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1px;
+}
+
+address{
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1px;
+    margin: 0 auto;
+    
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+a:hover{
+    color: orange;
+}
+
+.information{
+    color: white;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
