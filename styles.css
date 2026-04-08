@@ -1,69 +1,78 @@
-#foto {
-    width: 140px;
-    height: auto;
+body {
+    background-color: #000000;
+    font-family: Arial, sans-serif; /* Agregamos una fuente limpia */
 }
 
-.primerdiv{
+.primerdiv {
     text-align: center;
     background-color: #ffffff;
-    padding: 0px;
+    padding: 20px 0; /* Un poco de espacio arriba y abajo */
     margin: 0px;
     color: rgb(0, 0, 0);
 }
 
-.segundodiv{
+.segundodiv {
     display: flex;
     justify-content: center;
     align-items: center;
-    
+    margin-top: 20px;
 }
 
-#foto{
-    border-radius: 10px;
-    border:5px solid;
+#foto {
+    width: 140px;
+    height: auto;
+    border-radius: 50%; /* Cambiado a 50% para que sea un círculo, muy común en CVs */
+    border: 5px solid;
     border-color: white;
 }
 
-body{
-    background-color: #000000;
-}
-
-hr{
-    height: 5px;
+hr {
+    height: 2px; /* Un poco más delgado para que se vea elegante */
     margin-top: 20px;
     background-color: #ffffff;
+    border: none;
 }
 
-.datos{
+.datos {
     color: white;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    gap: 1px;
+    margin-top: 15px;
 }
 
-address{
+address {
+    display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    gap: 1px;
+    gap: 5px;
     margin: 0 auto;
-    
+    font-style: normal; /* Para quitar la cursiva por defecto de address */
 }
 
-a{
+a {
     text-decoration: none;
     color: rgb(255, 255, 255);
 }
 
-a:hover{
+a:hover {
     color: orange;
 }
 
-.information{
+.information {
     color: white;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
+    max-width: 800px; /* Limitamos el ancho para que la lectura sea más cómoda */
+    margin: 0 auto; /* Centramos el contenido de la información */
+    padding: 20px;
+}
+
+/* Estilo para las tarjetas de proyectos */
+.tarjeta {
+    background-color: #222; 
+    padding: 15px; 
+    margin-top: 10px; 
+    border-radius: 8px;
+    border: 1px solid #444;
 }
